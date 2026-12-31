@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BloodBuddy - Find donors</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <b>BloodBuddy</b>
+    <a href="home.html">Requests</a>
+    <a href="donors.html" class="active">Find donors</a>
+    <a href="map.html">Map</a>
+    <a href="my-requests.html">My requests</a>
+    <a href="history.html">History</a>
+    <a href="profile.html">Profile</a>
+    <button id="logout-btn" class="light">Log out</button>
+  </nav>
+
+  <main>
+    <h1>Find donors</h1>
+
+    
+    <div class="card">
+      <label for="blood-group">Blood group needed</label>
+      <select id="blood-group"></select>
+
+      
+      <label class="checkline">
+        <input type="checkbox" id="compatible" checked>
+        Also show compatible groups (for example O- can give to everyone)
+      </label>
+
+      <label for="district">District</label>
+      <select id="district"></select>
+    </div>
+
+    <p class="muted">Compatibility is a guide only. The hospital's doctors decide.</p>
+
+   
+    <div id="donor-list"></div>
+  </main>
+
+  <script type="module" src="js/donors.js"></script>
+</body>
+</html>

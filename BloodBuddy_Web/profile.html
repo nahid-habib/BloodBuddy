@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BloodBuddy - Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <b>BloodBuddy</b>
+    <a href="home.html">Requests</a>
+    <a href="donors.html">Find donors</a>
+    <a href="map.html">Map</a>
+    <a href="my-requests.html">My requests</a>
+    <a href="history.html">History</a>
+    <a href="profile.html" class="active">Profile</a>
+    <button id="logout-btn" class="light">Log out</button>
+  </nav>
+
+  <main>
+    <h1>My profile</h1>
+
+    <!-- FEATURE 2: donor profile -->
+    <form id="profile-form" class="card">
+      <label for="name">Full name</label>
+      <input type="text" id="name" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" pattern="(\+?88)?01[3-9][0-9]{8}" title="Enter a valid Bangladesh mobile number" required>
+
+      <label for="blood-group">Blood group</label>
+      <select id="blood-group" required></select>
+
+      <label for="district">District</label>
+      <select id="district" required></select>
+
+      <label><input type="checkbox" id="is-donor"> I am a donor</label>
+      <label><input type="checkbox" id="is-available"> Available to donate (untick to hide from search)</label>
+
+      <p class="muted">Last donation: <span id="last-donation">-</span> (updates when you log a donation in History)</p>
+
+      <p id="message" class="msg"></p>
+      <button type="submit">Save changes</button>
+    </form>
+
+    <!-- ITEM 13: optional approximate location for the map -->
+    <div class="card">
+      <strong>Map location (optional)</strong>
+      <p class="muted">Other logged-in users can see a point accurate to about 1 km, never your exact address. Only share it if you are comfortable with that.</p>
+      <p id="location-status" class="muted">Not shared.</p>
+      <button type="button" id="share-btn">Share my approximate location</button>
+      <button type="button" id="remove-btn" class="light">Remove my location</button>
+      <p id="location-message" class="msg"></p>
+    </div>
+  </main>
+
+  <script type="module" src="js/profile.js"></script>
+</body>
+</html>

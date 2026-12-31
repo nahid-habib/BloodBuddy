@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BloodBuddy - Requests</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <b>BloodBuddy</b>
+    <a href="home.html" class="active">Requests</a>
+    <a href="donors.html">Find donors</a>
+    <a href="map.html">Map</a>
+    <a href="my-requests.html">My requests</a>
+    <a href="history.html">History</a>
+    <a href="profile.html">Profile</a>
+    <button id="logout-btn" class="light">Log out</button>
+  </nav>
+
+  <main>
+    <h1>Open blood requests</h1>
+    <a class="btn" href="request.html">+ New blood request</a>
+
+    <!-- ITEM 3: donors can hide requests their blood group cannot give to -->
+    <label id="match-wrap" class="checkline" hidden>
+      <input type="checkbox" id="match-only" checked>
+      Show only requests my blood group can donate to
+    </label>
+
+    <!-- FEATURE 5: live list of open requests (filled by js/home.js) -->
+    <div id="request-list" style="margin-top: 16px;">
+      <p class="muted">Loading...</p>
+    </div>
+  </main>
+
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

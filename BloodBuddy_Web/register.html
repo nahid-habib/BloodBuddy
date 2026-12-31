@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BloodBuddy - Sign up</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <h1>Create account</h1>
+
+    <!-- FEATURE 1: sign up (+ choose Donor or Seeker) -->
+    <form id="register-form" class="card">
+      <label for="name">Full name</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" placeholder="01XXXXXXXXX"
+             pattern="(\+?88)?01[3-9][0-9]{8}" title="Enter a valid Bangladesh mobile number" required>
+
+      <label for="blood-group">Blood group</label>
+      <select id="blood-group" required></select>
+
+      <label for="district">District</label>
+      <select id="district" required></select>
+
+      <label for="role">I want to join as</label>
+      <select id="role">
+        <option value="donor">Donor</option>
+        <option value="seeker">Seeker</option>
+      </select>
+
+      <label for="password">Password (at least 6 characters)</label>
+      <input type="password" id="password" minlength="6" required>
+
+      <label for="confirm">Confirm password</label>
+      <input type="password" id="confirm" required>
+
+      <p id="message" class="msg"></p>
+      <button type="submit">Create account</button>
+    </form>
+
+    <p>Already have an account? <a href="index.html">Log in</a></p>
+  </main>
+
+  <script type="module" src="js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BloodBuddy - History</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <b>BloodBuddy</b>
+    <a href="home.html">Requests</a>
+    <a href="donors.html">Find donors</a>
+    <a href="map.html">Map</a>
+    <a href="my-requests.html">My requests</a>
+    <a href="history.html" class="active">History</a>
+    <a href="profile.html">Profile</a>
+    <button id="logout-btn" class="light">Log out</button>
+  </nav>
+
+  <main>
+    <h1>My donations</h1>
+
+    <!-- FEATURE 6: when can I donate again? -->
+    <div class="card"><strong id="eligibility">Loading...</strong></div>
+
+    <!-- FEATURE 6: log a donation -->
+    <form id="donation-form" class="card">
+      <label for="date">Date of donation</label>
+      <input type="date" id="date" required>
+      <p id="message" class="msg"></p>
+      <button type="submit">Log donation</button>
+    </form>
+
+    <!-- FEATURE 6: past donations (filled by js/history.js) -->
+    <div id="donation-list"></div>
+  </main>
+
+  <script type="module" src="js/history.js"></script>
+</body>
+</html>

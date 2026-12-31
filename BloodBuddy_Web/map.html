@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BloodBuddy - Map</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+</head>
+<body>
+  <nav>
+    <b>BloodBuddy</b>
+    <a href="home.html">Requests</a>
+    <a href="donors.html">Find donors</a>
+    <a href="map.html" class="active">Map</a>
+    <a href="my-requests.html">My requests</a>
+    <a href="history.html">History</a>
+    <a href="profile.html">Profile</a>
+    <button id="logout-btn" class="light">Log out</button>
+  </nav>
+
+  <main>
+    <h1>Map: nearby donors and requests</h1>
+
+    <div class="card">
+      <label for="blood-group">Blood group needed</label>
+      <select id="blood-group"></select>
+
+      <label for="radius">Distance from me</label>
+      <select id="radius">
+        <option value="0">Any distance</option>
+        <option value="5">Within 5 km</option>
+        <option value="10">Within 10 km</option>
+        <option value="25" selected>Within 25 km</option>
+        <option value="50">Within 50 km</option>
+      </select>
+
+      <label class="checkline"><input type="checkbox" id="show-donors" checked> Show donors (blue)</label>
+      <label class="checkline"><input type="checkbox" id="show-requests" checked> Show open requests (red)</label>
+
+      <button type="button" id="locate" class="light">Use my current location</button>
+      <p id="message" class="msg"></p>
+    </div>
+
+    <div id="map"></div>
+
+    <h2>Nearest first</h2>
+    <div id="near-list"></div>
+    <p class="muted">Donors only appear here if they chose to share an approximate location (about 1 km accuracy) in their profile.</p>
+  </main>
+
+  <script type="module" src="js/map.js"></script>
+</body>
+</html>
